@@ -13,13 +13,29 @@ Utiliza Ubuntu 16.04LTS (ubuntu/xenial64)
 # Primeira utilização
 Instalar o Vagrant e o Virtual Box
 
-1. VAGRANT
+1. VAGRANT - 2.2.9
 https://www.vagrantup.com/downloads - instalar levando em consideração o seu sistema operacional (olhe no painel de controle>sistema e segurança>Sistema)
 
-* vai precisar de reiniciar o computador
+**não reinicie o computador ainda**
 
 2. VIRTUAL BOX
-Instalar a versão 6.1.8 (https://www.virtualbox.org/wiki/Download_Old_Builds_6_1) 
+Instalar a versão 6.1.8 (https://www.virtualbox.org/wiki/Download_Old_Builds_6_1) - o Vagrant precisa dessa versão que é a compatível com o Vagrant (https://www.vagrantup.com/docs/providers/virtualbox)
 
+**não reinicie o computador ainda**
 
+3. Criar diretório para o HADATAC
+
+C:\Users\marci>cd\ (voltar a pasta)
+
+C:\>md hadatacvm (
+
+C:\>cd hadatacvm (entrar no diretório)
+
+C:\hadatacvm> 
+
+4. **Reinicie a máquina agora**
+
+5. próximo passo
+
+Abra a central 
  
